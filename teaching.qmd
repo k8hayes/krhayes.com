@@ -10,6 +10,8 @@ title-block-banner-color: white
 
 I currently teach the following courses in the Department of Environmental Science at Western Washington University.
 
-**Landscape Ecology**
+**Landscape Ecology.** In ESCI 435/535, we examine how landscape pattern is generated and why it matters to populations, communities, and ecosystem processes. Students engage with foundational concepts about the organization, functional interactions and dynamics of landscapes across temporal and spatial scales, then apply their understanding of landscape principles to land management problems.
 
-**Forest Ecology.** In ESCI 407/507, we
+**Forest Ecology.** In ESCI 407/507, we examine forests as complex systems, shaped by a myriad of interactions, external forces and legacies of space and time. Students explore key general frameworks of forest development, evolution, succession and management, then apply those frameworks to forests in the Pacific Northwest. A hands-on lab integrates field and lab-based learning, giving students direct experience with forest measurement data, tools and techniques.
+
+**Environmental Impact Assessment**. This capstone course examines the role of environmental impact assessment in environmental planning and decision-making. We explore how proposed actions can affect the physical, biological and human environment, and how those potential effects are identified, evaluated, communicated, and addressed. Students work in teams to prepare an environmental impact statement and participate in a public hearing to present their findings.
