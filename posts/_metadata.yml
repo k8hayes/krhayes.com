@@ -18,8 +18,3 @@ format:
 reference-location: margin
 citation-location: margin
 cap-location: margin
-
-# Adding comment sections
-comments: 
-  utterances: 
-    repo:  k8hayes/BlogComments
